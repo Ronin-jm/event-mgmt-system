@@ -1,0 +1,4 @@
+Event Name: bye bye 2026
+Event ID: EVT101
+Event Date: 15 December 2026
+Venue: German Hanger
